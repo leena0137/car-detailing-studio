@@ -1,0 +1,6 @@
+{
+  "name": "Car Detailing Studio",
+  "description": "Professional automotive detailing, paint correction, ceramic coating, and vehicle protection studio with services management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
